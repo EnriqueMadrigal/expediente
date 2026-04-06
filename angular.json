@@ -22,7 +22,15 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
+            ],
+            "scripts": [
+               "node_modules/jquery/dist/jquery.min.js",
+               "node_modules/@popperjs/core/dist/umd/popper.min.js",
+               "node_modules/bootstrap/dist/js/bootstrap.min.js",
+               "node_modules/@fortawesome/fontawesome-free/js/all.min.js"
             ]
           },
           "configurations": {
@@ -75,11 +83,22 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
+            ],
+            "scripts": [
+               "node_modules/jquery/dist/jquery.min.js",
+               "node_modules/@popperjs/core/dist/umd/popper.min.js",
+               "node_modules/bootstrap/dist/js/bootstrap.min.js",
+               "node_modules/@fortawesome/fontawesome-free/js/all.min.js"
             ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "3cd88b66-757d-4c55-b706-533e90f078ed"
   }
 }
